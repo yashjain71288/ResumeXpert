@@ -54,7 +54,8 @@ Visit http://localhost:3000 to view the app.
 🙋‍♂️ Author
 Made with ❤️ by Yash Jain
 📧 yash71288@gmail.com
-💻 AI/ML Engineer | Developer | Photographer
+💻 AI/ML Engineer | Developer | Photographer | Gamer | Entrepreneur
+🅾 @yash_burster | yashjain_photographer
 
 
 📃 License
