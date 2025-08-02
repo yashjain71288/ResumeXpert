@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+
+
+body {
+  transition: background-color 0.8s ease, color 0.8s ease;
+}
+
+.form-switch .form-check-input {
+  width: 2.5em;
+  height: 1.3em;
+  background-color: #ccc;
+  cursor: pointer;
+}
+
+.emoji-toggle {
+  width: 60px;
+  height: 30px;
+  background-color: #ddd;
+  border-radius: 50px;
+  padding: 3px;
+  cursor: pointer;
+  position: relative;
+  transition: background-color 0.3s ease;
+  margin-left: 10px;
+}
+
+.emoji-slider {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: white;
+  color: black;
+  font-size: 16px;
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.emoji-slider.dark {
+  left: 33px;
+  background-color: #222;
+  color: white;
+}
